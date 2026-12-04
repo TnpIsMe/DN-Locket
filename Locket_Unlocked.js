@@ -878,13 +878,17 @@ if (/locket/i.test(ua) || obj.entries || obj.state) {
         cfgM.remote_filters = cfgM.remote_filters || [];
         cfgM.picker_filters = cfgM.picker_filters || [];
         cfgM.sheet_filters = cfgM.sheet_filters || [];
-        var ids = [];
+        var ids = [], idsOnePhoto = [], idsFourPhotos = [], idsCmt = [];
         MY_FRAMES.forEach(function (m) {
             var img = MY_BASE + "/" + m.id + ".png?v=" + MY_VER;
             var ico = MY_BASE + "/" + m.id + "_icon.png?v=" + MY_VER;
+            var category = m.id.indexOf("pb_khung1_") === 0 ? "Photobooth 1 Ảnh 📷"
+                : m.id.indexOf("pb_khung4_") === 0 ? "Photobooth 4 Ảnh 📸"
+                : m.id.indexOf("cmt_") === 0 ? "Ảnh CMT 📬"
+                : SEC_VI;
             var entry = {
                 uid: m.id, id: m.id, name: m.vi, title: { en: m.en, vi: m.vi },
-                category: SEC_VI, prompt: m.en, style: "cutout", overlay: true,
+                category: category, prompt: m.en, style: "cutout", overlay: true,
                 imageUrl: img, iconUrl: ico, overlayImageUrl: img, overlayImageURL: img,
                 tintColor: m.c2, colors: [m.c1, m.c2], captureButtonColors: [m.c1, m.c2],
                 icon: { url: ico, iconUrl: ico, remoteImage: ico, sfSymbol: "heart.fill", symbol: "heart.fill", emoji: "" },
@@ -896,9 +900,23 @@ if (/locket/i.test(ua) || obj.entries || obj.state) {
             cfgM.remote_filters = cfgM.remote_filters.filter(function (f) { return f.uid !== m.id; });
             cfgM.remote_filters.push(entry);
             if (cfgM.picker_filters.indexOf(m.id) < 0) cfgM.picker_filters.push(m.id);
-            ids.push(m.id);
+            if (m.id.indexOf("pb_khung1_") === 0) idsOnePhoto.push(m.id);
+            else if (m.id.indexOf("pb_khung4_") === 0) idsFourPhotos.push(m.id);
+            else if (m.id.indexOf("cmt_") === 0) idsCmt.push(m.id);
+            else ids.push(m.id);
         });
-        cfgM.sheet_filters.unshift({ title: { en: SEC_EN, vi: SEC_VI }, filter_ids: ids, filterIds: ids });
+        var groups = [];
+        if (idsOnePhoto.length) groups.push({ title: { en: "Photobooth 1 Photo", vi: "Photobooth 1 Ảnh" }, filter_ids: idsOnePhoto, filterIds: idsOnePhoto });
+        if (idsFourPhotos.length) groups.push({ title: { en: "Photobooth 4 Photos", vi: "Photobooth 4 Ảnh" }, filter_ids: idsFourPhotos, filterIds: idsFourPhotos });
+        if (idsCmt.length) groups.push({ title: { en: "Comments", vi: "CMT" }, filter_ids: idsCmt, filterIds: idsCmt });
+        if (ids.length) groups.push({ title: { en: SEC_EN, vi: SEC_VI }, filter_ids: ids, filterIds: ids });
+        var ownGroupTitles = [SEC_VI, SEC_EN, "Photobooth 1 Ảnh", "Photobooth 1 Photo", "Photobooth 4 Ảnh", "Photobooth 4 Photos", "CMT", "Comments"];
+        cfgM.sheet_filters = groups.concat(cfgM.sheet_filters.filter(function (g) {
+            var title = g && g.title;
+            var vi = typeof title === "string" ? title : title && title.vi;
+            var en = typeof title === "object" && title ? title.en : "";
+            return ownGroupTitles.indexOf(vi) < 0 && ownGroupTitles.indexOf(en) < 0;
+        }));
         obj.entries.camera_filter_config = JSON.stringify(cfgM);
     } catch (e) {}
 }
