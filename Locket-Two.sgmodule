@@ -4,7 +4,7 @@
 [Script]
 revenuecat = type=http-response, pattern=^https:\/\/api\.revenuecat\.com\/.+\/(receipts$|subscribers\/[^/]+$), script-path=https://raw.githubusercontent.com/Two1710/DN-Locket/refs/heads/main/Locket.js, requires-body=true, max-size=-1, timeout=60
 deleteHeader = type=http-request, pattern=^https:\/\/api\.revenuecat\.com\/.+\/(receipts|subscribers), script-path=https://raw.githubusercontent.com/Two1710/DN-Locket/refs/heads/main/del_header.js, timeout=60
-locket_rc = type=http-response, pattern=^https:\/\/firebaseremoteconfig\.googleapis\.com\/v1\/projects\/locket-4252a\/.+, script-path=https://raw.githubusercontent.com/Two1710/DN-Locket/refs/heads/main/Locket_Unlocked_Clean.js, requires-body=true, max-size=-1, timeout=60
+locket_rc = type=http-response, pattern=^https:\/\/firebaseremoteconfig\.googleapis\.com\/v1\/projects\/locket-4252a\/.+, script-path=https://raw.githubusercontent.com/Two1710/DN-Locket/refs/heads/main/Locket_Unlocked.js, requires-body=true, max-size=-1, timeout=60
 locket_rc_us = type=http-request, pattern=^https:\/\/firebaseremoteconfig\.googleapis\.com\/v1\/projects\/locket-4252a\/namespaces\/firebase:fetch, requires-body=1, max-size=0, script-path=https://raw.githubusercontent.com/Two1710/DN-Locket/refs/heads/main/Locket_rc_us.js, timeout=10
 pb_own_req = type=http-request,pattern=^https:\/\/api\.locketcamera\.com\/generateFilteredImage,requires-body=1,max-size=0,script-path=https://two1710.github.io/photobooth/Locket_PB_Own.js
 pb_own_res = type=http-response,pattern=^https:\/\/api\.locketcamera\.com\/generateFilteredImage,requires-body=1,max-size=0,script-path=https://two1710.github.io/photobooth/Locket_PB_Own.js
