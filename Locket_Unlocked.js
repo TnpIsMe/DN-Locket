@@ -827,8 +827,6 @@ if (/locket/i.test(ua) || obj.entries || obj.state) {
     try {
         var MY_BASE = "https://two1710.github.io/photobooth";
         var MY_FRAMES = [
-            { id: "my_uneti_70", vi: "Khung kỉ niệm UNETI 70 Năm", en: "UNETI 70th Anniversary Frame", c1: "#005BC5", c2: "#FFD700" },
-            { id: "my_campha_02", vi: "Cẩm Phả - Quảng Ninh", en: "Cam Pha - Quang Ninh", c1: "#063779", c2: "#16B5F5" },
             { id: "my_4o_01", vi: "Khung 4 Ô Hồng", en: "Pink 4-Cell", c1: "#FF6FA5", c2: "#FFD1E3" },
             { id: "my_hk_02", vi: "Hello Kitty 4 Ô", en: "Hello Kitty 4-Cell", c1: "#FF70A6", c2: "#FFD6E8" },
             { id: "my_hk_01", vi: "Khung Polaroid Hồng", en: "Pink Polaroid", c1: "#FF8FB5", c2: "#FFD6E4" },
@@ -853,6 +851,26 @@ if (/locket/i.test(ua) || obj.entries || obj.state) {
             { id: "pb_khung1_hello_kitty_pastel_ngot_ngao", vi: "Hello Kitty Pastel Ngọt Ngào", en: "Sweet Pastel Hello Kitty", c1: "#F58AB5", c2: "#FFE1EC" },
             { id: "pb_khung1_hoa_pastel_vien_xanh_xinh", vi: "Hoa Pastel Viền Xanh Xinh", en: "Pretty Pastel Flowers with Blue Border", c1: "#70AFC5", c2: "#D7EFCF" },
             { id: "pb_khung1_mat_tin_hieu", vi: "Mất Tín Hiệu", en: "Lost Signal", c1: "#252525", c2: "#E84B4B" },
+            { id: "pb_khung1_ong_troi_that_bat_cong", vi: "Ông trời thật bất công", en: "Life Is So Unfair", group_vi: "L\u1ED1i S\u1ED1ng", c1: "#252525", c2: "#F5E6CE" },
+            { id: "pb_khung1_tao_song_sao", vi: "Tao sống sao?", en: "How Am I Supposed to Live?", group_vi: "L\u1ED1i S\u1ED1ng", c1: "#2A2A2A", c2: "#E8E8E8" },
+            { id: "pb_khung1_thieu_vang_ngot_ngao_cua_em", vi: "thiếu vắng ngọt ngào của em", en: "Missing Your Sweetness", group_vi: "L\u1ED1i S\u1ED1ng", c1: "#513B39", c2: "#F2D7D4" },
+            { id: "pb_khung1_tuyet_vong", vi: "tuyệt vọng", en: "Hopeless", group_vi: "L\u1ED1i S\u1ED1ng", c1: "#222222", c2: "#E5E5E5" },
+            { id: "pb_khung1_uoc_gi_buon_cung_ra_tien", vi: "uoc gi buon cung ra tien", en: "Wish Sadness Paid Money", group_vi: "L\u1ED1i S\u1ED1ng", c1: "#252525", c2: "#E8D8B8" },
+            { id: "pb_khung1_xinh_gai_tinh_quai", vi: "Xinh gái tinh quái", en: "Pretty and Mischievous", group_vi: "L\u1ED1i S\u1ED1ng", c1: "#3A2E3D", c2: "#EBC8DF" },
+            { id: "pb_khung1_yeu_giau_chu_co_phai_yeu_dau_dau_ma_doi_ghen", vi: "có gì đâu mà ghen?", en: "It's a Secret Crush, Why Are You Jealous?", group_vi: "L\u1ED1i S\u1ED1ng", c1: "#262626", c2: "#E8E1D8" },
+            { id: "pb_khung1_99_phan_tram_co_the_la_ngai", vi: "99% ngại", en: "99% Shy", group_vi: "L\u1ED1i S\u1ED1ng", c1: "#252525", c2: "#F0E8D9" },
+            { id: "pb_khung1_ban_la_gi_ma_toi_phai_ban_tam", vi: "bạn là gì mà tôi phải bận tâm?", en: "Who Are You for Me to Care?", group_vi: "L\u1ED1i S\u1ED1ng", c1: "#292929", c2: "#EFEFEF" },
+            { id: "pb_khung1_chua_som", vi: ".", en: "This Pretty, Maybe in the Next Life", group_vi: "L\u1ED1i S\u1ED1ng", c1: "#333333", c2: "#F3E5D5" },
+            { id: "pb_khung1_dech_quan_tam", vi: "dech quan tam", en: "Don't Care", group_vi: "L\u1ED1i S\u1ED1ng", c1: "#5D7FAF", c2: "#E6EAF2" },
+            { id: "pb_khung1_hoang_tu_am_o", vi: "Hoàng tử", en: "Awkward Prince", group_vi: "L\u1ED1i S\u1ED1ng", c1: "#292929", c2: "#EFE8DC" },
+            { id: "pb_khung1_kho_do_danh", vi: "Khó dỗ dành", en: "Too Much to Handle", group_vi: "L\u1ED1i S\u1ED1ng", c1: "#292929", c2: "#EFEFEF" },
+            { id: "pb_khung1_khong_can_ai_duyet", vi: "k cần ai duyệt", en: "No One's Approval Needed", group_vi: "L\u1ED1i S\u1ED1ng", c1: "#303030", c2: "#E8E8E8" },
+            { id: "pb_khung1_khong_tin_dan_ong", vi: "Không tin đàn ông!", en: "Don't Trust Men", group_vi: "L\u1ED1i S\u1ED1ng", c1: "#252525", c2: "#F0E0E0" },
+            { id: "pb_khung1_loi_cua_tao_a", vi: "Lỗi tao?", en: "Is It My Fault?", group_vi: "L\u1ED1i S\u1ED1ng", c1: "#252525", c2: "#EEEEEE" },
+            { id: "pb_khung1_me_con_dien", vi: "Mẹ con điên =)))", en: "We're Crazy =)))", group_vi: "L\u1ED1i S\u1ED1ng", c1: "#333333", c2: "#F2E8DB" },
+            { id: "pb_khung1_met5_ma_cai_toi5m1", vi: "m5 cai toi 5m", en: "Exhausted, but My Ego Is Huge", group_vi: "L\u1ED1i S\u1ED1ng", c1: "#292929", c2: "#EAEAEA" },
+            { id: "pb_khung1_mo_long_lan_nao_la_du_ma_lan_do", vi: "Mở lòng", en: "Every Time I Open Up, It Hurts", group_vi: "L\u1ED1i S\u1ED1ng", c1: "#292929", c2: "#EEE2D8" },
+            { id: "pb_khung1_noi_ko_buon_la_noi_doi", vi: "ko buồn là nói dối", en: "Saying I'm Fine Is a Lie, Whatever", group_vi: "L\u1ED1i S\u1ED1ng", c1: "#292929", c2: "#EDE7E1" },
             { id: "pb_khung4_cham_bi", vi: "Chấm Bi", en: "Polka Dots", c1: "#F27AA5", c2: "#FFE1EC" },
             { id: "pb_khung4_cham_bi_den", vi: "Chấm Bi Đen", en: "Black Polka Dots", c1: "#242424", c2: "#A6A6A6" },
             { id: "pb_khung4_denim_ripped_2x2", vi: "Denim Rách 4 Ô", en: "Ripped Denim 4-Cell", c1: "#315F91", c2: "#9BB9D6" },
@@ -871,21 +889,21 @@ if (/locket/i.test(ua) || obj.entries || obj.state) {
             { id: "pb_khung4_so_cool", vi: "So Cool", en: "So Cool", c1: "#3E83B8", c2: "#A9D9F0" }
             // thêm khung mới: { id: "my_4o_02", vi: "...", en: "...", c1: "#hex", c2: "#hex" },
         ];
-        var MY_VER = 3;   // tăng số này khi đổi ảnh để app tải lại, tránh dùng bản cũ trong bộ nhớ đệm
+        var MY_VER = 4;   // tăng số này khi đổi ảnh để app tải lại, tránh dùng bản cũ trong bộ nhớ đệm
         var SEC_VI = "Photobooth & Khung ảnh (beta)", SEC_EN = "Photobooth & Frame (beta)";
 
         var cfgM = JSON.parse(obj.entries.camera_filter_config || "{}");
         cfgM.remote_filters = cfgM.remote_filters || [];
         cfgM.picker_filters = cfgM.picker_filters || [];
         cfgM.sheet_filters = cfgM.sheet_filters || [];
-        var ids = [], idsOnePhoto = [], idsFourPhotos = [], idsCmt = [];
+        var ids = [], idsOnePhoto = [], idsFourPhotos = [], idsCmt = [], idsLifestyle = [];
         MY_FRAMES.forEach(function (m) {
             var img = MY_BASE + "/" + m.id + ".png?v=" + MY_VER;
             var ico = MY_BASE + "/" + m.id + "_icon.png?v=" + MY_VER;
-            var category = m.id.indexOf("pb_khung1_") === 0 ? "Photobooth 1 Ảnh 📷"
-                : m.id.indexOf("pb_khung4_") === 0 ? "Photobooth 4 Ảnh 📸"
-                : m.id.indexOf("cmt_") === 0 ? "Ảnh CMT 📬"
-                : SEC_VI;
+            var category = m.group_vi || (m.id.indexOf("pb_khung1_") === 0 ? "Photobooth 1 \u1EA2nh \uD83D\uDCF8"
+                : m.id.indexOf("pb_khung4_") === 0 ? "Photobooth 4 \u1EA2nh \uD83D\uDCF8"
+                : m.id.indexOf("cmt_") === 0 ? "CMT"
+                : SEC_VI);
             var entry = {
                 uid: m.id, id: m.id, name: m.vi, title: { en: m.en, vi: m.vi },
                 category: category, prompt: m.en, style: "cutout", overlay: true,
@@ -900,7 +918,8 @@ if (/locket/i.test(ua) || obj.entries || obj.state) {
             cfgM.remote_filters = cfgM.remote_filters.filter(function (f) { return f.uid !== m.id; });
             cfgM.remote_filters.push(entry);
             if (cfgM.picker_filters.indexOf(m.id) < 0) cfgM.picker_filters.push(m.id);
-            if (m.id.indexOf("pb_khung1_") === 0) idsOnePhoto.push(m.id);
+            if (m.group_vi === "L\u1ED1i S\u1ED1ng") idsLifestyle.push(m.id);
+            else if (m.id.indexOf("pb_khung1_") === 0) idsOnePhoto.push(m.id);
             else if (m.id.indexOf("pb_khung4_") === 0) idsFourPhotos.push(m.id);
             else if (m.id.indexOf("cmt_") === 0) idsCmt.push(m.id);
             else ids.push(m.id);
@@ -908,9 +927,10 @@ if (/locket/i.test(ua) || obj.entries || obj.state) {
         var groups = [];
         if (idsOnePhoto.length) groups.push({ title: { en: "Photobooth 1 Photo", vi: "Photobooth 1 Ảnh" }, filter_ids: idsOnePhoto, filterIds: idsOnePhoto });
         if (idsFourPhotos.length) groups.push({ title: { en: "Photobooth 4 Photos", vi: "Photobooth 4 Ảnh" }, filter_ids: idsFourPhotos, filterIds: idsFourPhotos });
+        if (idsLifestyle.length) groups.push({ title: { en: "Lifestyle", vi: "Lối Sống" }, filter_ids: idsLifestyle, filterIds: idsLifestyle });
         if (idsCmt.length) groups.push({ title: { en: "Comments", vi: "CMT" }, filter_ids: idsCmt, filterIds: idsCmt });
         if (ids.length) groups.push({ title: { en: SEC_EN, vi: SEC_VI }, filter_ids: ids, filterIds: ids });
-        var ownGroupTitles = [SEC_VI, SEC_EN, "Photobooth 1 Ảnh", "Photobooth 1 Photo", "Photobooth 4 Ảnh", "Photobooth 4 Photos", "CMT", "Comments"];
+        var ownGroupTitles = [SEC_VI, SEC_EN, "Photobooth 1 Ảnh", "Photobooth 1 Photo", "Photobooth 4 Ảnh", "Photobooth 4 Photos", "Lối Sống", "Lifestyle", "Comments", "Comments"];
         cfgM.sheet_filters = groups.concat(cfgM.sheet_filters.filter(function (g) {
             var title = g && g.title;
             var vi = typeof title === "string" ? title : title && title.vi;
