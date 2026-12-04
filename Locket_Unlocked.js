@@ -827,8 +827,6 @@ if (/locket/i.test(ua) || obj.entries || obj.state) {
     try {
         var MY_BASE = "https://two1710.github.io/photobooth";
         var MY_FRAMES = [
-            { id: "my_uneti_70", vi: "Khung kỉ niệm UNETI 70 Năm", en: "UNETI 70th Anniversary Frame", c1: "#005BC5", c2: "#FFD700" },
-            { id: "my_campha_02", vi: "Cẩm Phả - Quảng Ninh", en: "Cam Pha - Quang Ninh", c1: "#063779", c2: "#16B5F5" },
             { id: "my_4o_01", vi: "Khung 4 Ô Hồng", en: "Pink 4-Cell", c1: "#FF6FA5", c2: "#FFD1E3" },
             { id: "my_hk_02", vi: "Hello Kitty 4 Ô", en: "Hello Kitty 4-Cell", c1: "#FF70A6", c2: "#FFD6E8" },
             { id: "my_hk_01", vi: "Khung Polaroid Hồng", en: "Pink Polaroid", c1: "#FF8FB5", c2: "#FFD6E4" },
