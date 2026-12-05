@@ -41,6 +41,23 @@ if (/locket/i.test(ua) || obj.entries || obj.state) {
             interval: 2592000,
             profile_banner: true
         }),
+        feature_discovery_popup_config: JSON.stringify({
+            tag: "LOCKET GOLD",
+            tag_gradient: true,
+            tag_style: "gold_gradient",
+            title: "Thông Báo !",
+            image_url: "https://raw.githubusercontent.com/Two1710/DN-Locket/refs/heads/main/img/banner.jpg",
+            image_link: "https://raw.githubusercontent.com/Two1710/DN-Locket/refs/heads/main/img/banner.jpg",
+            feature_set: [{
+                title: "Cao Dương Nghĩa (Two1710) 💛",
+                body: "Đã kích hoạt thành công Locket Gold VIP 💛"
+            }],
+            primary_button_title: "Xong",
+            campaign: "locket_gold_activation_success_20261205",
+            start_at: "2020-01-01T00:00:00",
+            end_at: "2099-12-31T23:59:59",
+            use_local_time_zone: true
+        }),
         android_subscribe_gold_button_enabled: "false",
         profile_badge_visible: "true",
         lunar_new_year_app_icon_enabled: "true"
@@ -846,31 +863,82 @@ if (/locket/i.test(ua) || obj.entries || obj.state) {
             { id: "cmt_xinh", vi: "Xinh", en: "Pretty", c1: "#43A6C8", c2: "#FF90A5" },
             { id: "pb_khung1_film_nostalgia", vi: "Film hoài niệm", en: "Film Nostalgia", c1: "#8A5A3B", c2: "#D9B38C" },
             { id: "pb_khung1_frame_classic_pb", vi: "Khung Photobooth Cổ điển", en: "Classic Photo Booth Frame", c1: "#3B332D", c2: "#D8C9AE" },
-            { id: "pb_khung1_han_toan", vi: "Hàn Toàn", en: "Han Toan", c1: "#2879B9", c2: "#A9D8F2" },
+            { id: "pb_khung1_han_toan", vi: "Hận Toán", en: "Han Toan", c1: "#2879B9", c2: "#A9D8F2" },
             { id: "pb_khung1_hello_kitty_hong_pastel", vi: "Hello Kitty Hồng Pastel", en: "Hello Kitty Pink Pastel", c1: "#FF70A6", c2: "#FFD6E8" },
             { id: "pb_khung1_hello_kitty_pastel_ngot_ngao", vi: "Hello Kitty Pastel Ngọt Ngào", en: "Sweet Pastel Hello Kitty", c1: "#F58AB5", c2: "#FFE1EC" },
             { id: "pb_khung1_hoa_pastel_vien_xanh_xinh", vi: "Hoa Pastel Viền Xanh Xinh", en: "Pretty Pastel Flowers with Blue Border", c1: "#70AFC5", c2: "#D7EFCF" },
             { id: "pb_khung1_mat_tin_hieu", vi: "Mất Tín Hiệu", en: "Lost Signal", c1: "#252525", c2: "#E84B4B" },
-            { id: "pb_khung1_ong_troi_that_bat_cong", vi: "Ông trời thật bất công", en: "Life Is So Unfair", group_vi: "L\u1ED1i S\u1ED1ng", c1: "#252525", c2: "#F5E6CE" },
-            { id: "pb_khung1_tao_song_sao", vi: "Tao sống sao?", en: "How Am I Supposed to Live?", group_vi: "L\u1ED1i S\u1ED1ng", c1: "#2A2A2A", c2: "#E8E8E8" },
-            { id: "pb_khung1_thieu_vang_ngot_ngao_cua_em", vi: "thiếu vắng ngọt ngào của em", en: "Missing Your Sweetness", group_vi: "L\u1ED1i S\u1ED1ng", c1: "#513B39", c2: "#F2D7D4" },
-            { id: "pb_khung1_tuyet_vong", vi: "tuyệt vọng", en: "Hopeless", group_vi: "L\u1ED1i S\u1ED1ng", c1: "#222222", c2: "#E5E5E5" },
-            { id: "pb_khung1_uoc_gi_buon_cung_ra_tien", vi: "uoc gi buon cung ra tien", en: "Wish Sadness Paid Money", group_vi: "L\u1ED1i S\u1ED1ng", c1: "#252525", c2: "#E8D8B8" },
-            { id: "pb_khung1_xinh_gai_tinh_quai", vi: "Xinh gái tinh quái", en: "Pretty and Mischievous", group_vi: "L\u1ED1i S\u1ED1ng", c1: "#3A2E3D", c2: "#EBC8DF" },
-            { id: "pb_khung1_yeu_giau_chu_co_phai_yeu_dau_dau_ma_doi_ghen", vi: "có gì đâu mà ghen?", en: "It's a Secret Crush, Why Are You Jealous?", group_vi: "L\u1ED1i S\u1ED1ng", c1: "#262626", c2: "#E8E1D8" },
-            { id: "pb_khung1_99_phan_tram_co_the_la_ngai", vi: "99% ngại", en: "99% Shy", group_vi: "L\u1ED1i S\u1ED1ng", c1: "#252525", c2: "#F0E8D9" },
-            { id: "pb_khung1_ban_la_gi_ma_toi_phai_ban_tam", vi: "bạn là gì mà tôi phải bận tâm?", en: "Who Are You for Me to Care?", group_vi: "L\u1ED1i S\u1ED1ng", c1: "#292929", c2: "#EFEFEF" },
-            { id: "pb_khung1_chua_som", vi: ".", en: "This Pretty, Maybe in the Next Life", group_vi: "L\u1ED1i S\u1ED1ng", c1: "#333333", c2: "#F3E5D5" },
-            { id: "pb_khung1_dech_quan_tam", vi: "dech quan tam", en: "Don't Care", group_vi: "L\u1ED1i S\u1ED1ng", c1: "#5D7FAF", c2: "#E6EAF2" },
-            { id: "pb_khung1_hoang_tu_am_o", vi: "Hoàng tử", en: "Awkward Prince", group_vi: "L\u1ED1i S\u1ED1ng", c1: "#292929", c2: "#EFE8DC" },
-            { id: "pb_khung1_kho_do_danh", vi: "Khó dỗ dành", en: "Too Much to Handle", group_vi: "L\u1ED1i S\u1ED1ng", c1: "#292929", c2: "#EFEFEF" },
-            { id: "pb_khung1_khong_can_ai_duyet", vi: "k cần ai duyệt", en: "No One's Approval Needed", group_vi: "L\u1ED1i S\u1ED1ng", c1: "#303030", c2: "#E8E8E8" },
-            { id: "pb_khung1_khong_tin_dan_ong", vi: "Không tin đàn ông!", en: "Don't Trust Men", group_vi: "L\u1ED1i S\u1ED1ng", c1: "#252525", c2: "#F0E0E0" },
-            { id: "pb_khung1_loi_cua_tao_a", vi: "Lỗi tao?", en: "Is It My Fault?", group_vi: "L\u1ED1i S\u1ED1ng", c1: "#252525", c2: "#EEEEEE" },
-            { id: "pb_khung1_me_con_dien", vi: "Mẹ con điên =)))", en: "We're Crazy =)))", group_vi: "L\u1ED1i S\u1ED1ng", c1: "#333333", c2: "#F2E8DB" },
-            { id: "pb_khung1_met5_ma_cai_toi5m1", vi: "m5 cai toi 5m", en: "Exhausted, but My Ego Is Huge", group_vi: "L\u1ED1i S\u1ED1ng", c1: "#292929", c2: "#EAEAEA" },
-            { id: "pb_khung1_mo_long_lan_nao_la_du_ma_lan_do", vi: "Mở lòng", en: "Every Time I Open Up, It Hurts", group_vi: "L\u1ED1i S\u1ED1ng", c1: "#292929", c2: "#EEE2D8" },
-            { id: "pb_khung1_noi_ko_buon_la_noi_doi", vi: "ko buồn là nói dối", en: "Saying I'm Fine Is a Lie, Whatever", group_vi: "L\u1ED1i S\u1ED1ng", c1: "#292929", c2: "#EDE7E1" },
+            { id: "pb_khung1_ong_troi_that_bat_cong", vi: "Ông trời thật bất công", en: "Life Is So Unfair", group_vi: "Lối Sống", c1: "#252525", c2: "#F5E6CE" },
+            { id: "pb_khung1_tao_song_sao", vi: "Tao sống sao?", en: "How Am I Supposed to Live?", group_vi: "Lối Sống", c1: "#2A2A2A", c2: "#E8E8E8" },
+            { id: "pb_khung1_thieu_vang_ngot_ngao_cua_em", vi: "thiếu vắng ngọt ngào của em", en: "Missing Your Sweetness", group_vi: "Lối Sống", c1: "#513B39", c2: "#F2D7D4" },
+            { id: "pb_khung1_tuyet_vong", vi: "tuyệt vọng", en: "Hopeless", group_vi: "Lối Sống", c1: "#222222", c2: "#E5E5E5" },
+            { id: "pb_khung1_uoc_gi_buon_cung_ra_tien", vi: "uoc gi buon cung ra tien", en: "Wish Sadness Paid Money", group_vi: "Lối Sống", c1: "#252525", c2: "#E8D8B8" },
+            { id: "pb_khung1_xinh_gai_tinh_quai", vi: "Xinh gái tinh quái", en: "Pretty and Mischievous", group_vi: "Lối Sống", c1: "#3A2E3D", c2: "#EBC8DF" },
+            { id: "pb_khung1_yeu_giau_chu_co_phai_yeu_dau_dau_ma_doi_ghen", vi: "có gì đâu mà ghen?", en: "It's a Secret Crush, Why Are You Jealous?", group_vi: "Lối Sống", c1: "#262626", c2: "#E8E1D8" },
+            { id: "pb_khung1_99_phan_tram_co_the_la_ngai", vi: "99% ngại", en: "99% Shy", group_vi: "Lối Sống", c1: "#252525", c2: "#F0E8D9" },
+            { id: "pb_khung1_ban_la_gi_ma_toi_phai_ban_tam", vi: "bạn là gì mà tôi phải bận tâm?", en: "Who Are You for Me to Care?", group_vi: "Lối Sống", c1: "#292929", c2: "#EFEFEF" },
+            { id: "pb_khung1_chua_som", vi: ".", en: "This Pretty, Maybe in the Next Life", group_vi: "Lối Sống", c1: "#333333", c2: "#F3E5D5" },
+            { id: "pb_khung1_dech_quan_tam", vi: "dech quan tam", en: "Don't Care", group_vi: "Lối Sống", c1: "#5D7FAF", c2: "#E6EAF2" },
+            { id: "pb_khung1_hoang_tu_am_o", vi: "Hoàng tử", en: "Awkward Prince", group_vi: "Lối Sống", c1: "#292929", c2: "#EFE8DC" },
+            { id: "pb_khung1_kho_do_danh", vi: "Khó dỗ dành", en: "Too Much to Handle", group_vi: "Lối Sống", c1: "#292929", c2: "#EFEFEF" },
+            { id: "pb_khung1_khong_can_ai_duyet", vi: "k cần ai duyệt", en: "No One's Approval Needed", group_vi: "Lối Sống", c1: "#303030", c2: "#E8E8E8" },
+            { id: "pb_khung1_khong_tin_dan_ong", vi: "Không tin đàn ông!", en: "Don't Trust Men", group_vi: "Lối Sống", c1: "#252525", c2: "#F0E0E0" },
+            { id: "pb_khung1_loi_cua_tao_a", vi: "Lỗi tao?", en: "Is It My Fault?", group_vi: "Lối Sống", c1: "#252525", c2: "#EEEEEE" },
+            { id: "pb_khung1_me_con_dien", vi: "Mẹ con điên =)))", en: "We're Crazy =)))", group_vi: "Lối Sống", c1: "#333333", c2: "#F2E8DB" },
+            { id: "pb_khung1_met5_ma_cai_toi5m1", vi: "m5 cai toi 5m", en: "Exhausted, but My Ego Is Huge", group_vi: "Lối Sống", c1: "#292929", c2: "#EAEAEA" },
+            { id: "pb_khung1_mo_long_lan_nao_la_du_ma_lan_do", vi: "Mở lòng", en: "Every Time I Open Up, It Hurts", group_vi: "Lối Sống", c1: "#292929", c2: "#EEE2D8" },
+            { id: "pb_khung1_noi_ko_buon_la_noi_doi", vi: "ko buồn là nói dối", en: "Saying I'm Fine Is a Lie, Whatever", group_vi: "Lối Sống", c1: "#292929", c2: "#EDE7E1" },
+            { id: "trend_camera_an_ninh", vi: "Camera An Ninh", en: "Security Camera", group_vi: "Trending", c1: "#5E6872", c2: "#E2E7EB" },
+            { id: "trend_chat_nhom_leak", vi: "Chat Nhóm Leak", en: "Leaked Group Chat", group_vi: "Trending", c1: "#1685F8", c2: "#D7EAFE" },
+            { id: "trend_giao_vien_cham_bai", vi: "Giáo Viên Chấm Bài", en: "Teacher Grading", group_vi: "Trending", c1: "#B9424D", c2: "#F4D9D9" },
+            { id: "trend_hoa_don_di_choi", vi: "Hóa Đơn Đi Chơi", en: "Going Out Bill", group_vi: "Trending", c1: "#A57B47", c2: "#F4E6C8" },
+            { id: "trend_nhiem_vu_hom_nay_la", vi: "Nhiệm vụ hôm nay là", en: "Today's Mission", group_vi: "Trending", c1: "#49A86D", c2: "#D9F0DF" },
+            { id: "trend_thong_bao_ngan_hang", vi: "Thông báo ngân hàng", en: "Bank Notification", group_vi: "Trending", c1: "#39A96B", c2: "#D8F1E2" },
+            { id: "trend_ve_giu_xe", vi: "Vé Giữ Xe", en: "Parking Ticket", group_vi: "Trending", c1: "#78A66C", c2: "#E1EBD5" },
+            { id: "trend_vo_hoc_sinh", vi: "Phiếu bé ngoan", en: "Phiếu bé ngoan", group_vi: "Trending", c1: "#C45252", c2: "#F5DFDF" },
+            { id: "trend_bang_tin_khan", vi: "Bảng tin khẩn", en: "Breaking News", group_vi: "Trending", c1: "#D7262E", c2: "#1B263B" },
+            { id: "trend_binh_luan_duoc_ghim", vi: "Bình Luận Được Ghim", en: "Pinned Comment", group_vi: "Trending", c1: "#89929B", c2: "#E5E9ED" },
+            { id: "pb_khung1_card", vi: "Card Photobooth", en: "Photo Booth Card", c1: "#7E6B5A", c2: "#EFE3D5" },
+            { id: "pb_khung1_iphone", vi: "iPhone", en: "iPhone", c1: "#343434", c2: "#E8E8E8" },
+            { id: "pb_khung1_khong_buong", vi: "Kh\u00F4ng Bu\u00F4ng", en: "Don't Let Go", c1: "#3F5E68", c2: "#D5E8E8" },
+            { id: "pb_khung1_spotifyPC", vi: "Spotify PC", en: "Spotify PC", c1: "#1F1F1F", c2: "#1DB954" },
+            { id: "pb_khung3_christmas1", vi: "Giáng Sinh 1", en: "Christmas 1", c1: "#8D1B24", c2: "#F7E4D8" },
+            { id: "pb_khung3_christmas2", vi: "Giáng Sinh 2", en: "Christmas 2", c1: "#9B1C24", c2: "#F6E7D8" },
+            { id: "pb_khung3_christmas3", vi: "Giáng Sinh 3", en: "Christmas 3", c1: "#9D151C", c2: "#F8E8D9" },
+            { id: "pb_khung3_da_bao", vi: "Da Báo", en: "Leopard Print", c1: "#583E32", c2: "#E8D7C1" },
+            { id: "pb_khung3_daily_us", vi: "The Daily US", en: "The Daily US", c1: "#474239", c2: "#E8E2D5" },
+            { id: "pb_khung3_google", vi: "Google", en: "Google", c1: "#4285F4", c2: "#EA4335" },
+            { id: "pb_khung3_hoi_ban_than", vi: "Hội Bạn Thân", en: "Best Friends", c1: "#EEA8B8", c2: "#DDF1C8" },
+            { id: "pb_khung3_pixel1", vi: "Pixel 1", en: "Pixel 1", c1: "#5945A5", c2: "#F3B941" },
+            { id: "pb_khung4_hoi_ban_hoat_hinh", vi: "Hội Bạn Hoạt Hình", en: "Cartoon Friends", c1: "#F18CC5", c2: "#FFE1F0" },
+            { id: "pb_khung4_holo_4cut", vi: "Holo 4 Cut", en: "Holo 4 Cut", c1: "#9B78C8", c2: "#E8DDF7" },
+            { id: "pb_khung4_i_love_you", vi: "I Love You", en: "I Love You", c1: "#B3846A", c2: "#F3E5D7" },
+            { id: "pb_khung4_inspire_arena", vi: "Inspire Arena", en: "Inspire Arena", c1: "#287AC5", c2: "#D6ECFA" },
+            { id: "pb_khung4_ios_home", vi: "iOS Home", en: "iOS Home", c1: "#48A9E8", c2: "#D8F0FD" },
+            { id: "pb_khung4_jack97", vi: "Jack 97", en: "Jack 97", c1: "#E7B546", c2: "#F5E8C9" },
+            { id: "pb_khung4_khung_long_pastel", vi: "Khủng Long Pastel", en: "Pastel Dinosaurs", c1: "#B6D995", c2: "#EAF4D9" },
+            { id: "pb_khung4_locket_reactions", vi: "Locket Reactions", en: "Locket Reactions", c1: "#343434", c2: "#F4C542" },
+            { id: "pb_khung4_loopy_tra_sua", vi: "Loopy Trà Sữa", en: "Loopy Milk Tea", c1: "#F18BAE", c2: "#FFE1E9" },
+            { id: "pb_khung4_meo_tiem_banh", vi: "Mèo Tiệm Bánh", en: "Bakery Cats", c1: "#E8A978", c2: "#F9E8C9" },
+            { id: "pb_khung4_merry_christmas", vi: "Merry Christmas", en: "Merry Christmas", c1: "#111111", c2: "#E5D6D0" },
+            { id: "pb_khung4_minions", vi: "Minions", en: "Minions", c1: "#F8D13C", c2: "#DDECF8" },
+            { id: "pb_khung4_ngay_moi", vi: "Ngày Mới", en: "A New Day", c1: "#35A66A", c2: "#EBD1E1" },
+            { id: "pb_khung4_one_piece", vi: "One Piece", en: "One Piece", c1: "#F4A93F", c2: "#D9E8F4" },
+            { id: "pb_khung4_pudding_vang", vi: "Pudding Vàng", en: "Yellow Pudding", c1: "#F2B86E", c2: "#FFF0CE" },
+            { id: "pb_khung4_ripped_paper_4cut", vi: "Ripped Paper 4 Cut", en: "Ripped Paper 4 Cut", c1: "#C24042", c2: "#F3DDD5" },
+            { id: "pb_khung4_scrapbook_do", vi: "Scrapbook Đỏ", en: "Red Scrapbook", c1: "#A83332", c2: "#F3E6D9" },
+            { id: "pb_khung4_scrapbook_ripped_4cut", vi: "Scrapbook Ripped 4 Cut", en: "Scrapbook Ripped 4 Cut", c1: "#8B684A", c2: "#EADCCB" },
+            { id: "pb_khung4_scrapbook_xanh", vi: "Scrapbook Xanh", en: "Blue Scrapbook", c1: "#8BB6D2", c2: "#E5F1F8" },
+            { id: "pb_khung4_snoopy", vi: "Snoopy", en: "Snoopy", c1: "#82B9DC", c2: "#DDEFFC" },
+            { id: "pb_khung4_snoopy_instagram", vi: "Snoopy Instagram", en: "Snoopy Instagram", c1: "#F6A0C1", c2: "#FCE3ED" },
+            { id: "pb_khung4_soulmate_film", vi: "Soulmate Film", en: "Soulmate Film", c1: "#6A5142", c2: "#E7D6BD" },
+            { id: "pb_khung4_tho_dau_tay", vi: "Thỏ Dâu Tây", en: "Strawberry Bunny", c1: "#E58AA5", c2: "#FBE2E9" },
+            { id: "pb_khung4_thuy_thu_mat_trang", vi: "Thủy Thủ Mặt Trăng", en: "Sailor Moon", c1: "#E783C2", c2: "#F8DDF1" },
+            { id: "pb_khung4_tiem_banh_mat_ong", vi: "Tiệm Bánh Mật Ong", en: "Honey Bakery", c1: "#F1B976", c2: "#F9E7BE" },
+            { id: "pb_khung4_totoro", vi: "Totoro", en: "Totoro", c1: "#90AE7A", c2: "#E5EEDB" },
+            { id: "pb_khung4_totoro_rung_xanh", vi: "Totoro Rừng Xanh", en: "Totoro Forest", c1: "#6D9A76", c2: "#DCEBDD" },
+            { id: "pb_khung4_vit_da_ngoai", vi: "Vịt Dã Ngoại", en: "Duck Picnic", c1: "#F0C05C", c2: "#F9EBC6" },
+            { id: "pb_khung4_vit_vuon_hoa", vi: "Vịt Vườn Hoa", en: "Duck Flower Garden", c1: "#E6A1C1", c2: "#F7E1EC" },
             { id: "pb_khung4_cham_bi", vi: "Chấm Bi", en: "Polka Dots", c1: "#F27AA5", c2: "#FFE1EC" },
             { id: "pb_khung4_cham_bi_den", vi: "Chấm Bi Đen", en: "Black Polka Dots", c1: "#242424", c2: "#A6A6A6" },
             { id: "pb_khung4_denim_ripped_2x2", vi: "Denim Rách 4 Ô", en: "Ripped Denim 4-Cell", c1: "#315F91", c2: "#9BB9D6" },
@@ -889,18 +957,19 @@ if (/locket/i.test(ua) || obj.entries || obj.state) {
             { id: "pb_khung4_so_cool", vi: "So Cool", en: "So Cool", c1: "#3E83B8", c2: "#A9D9F0" }
             // thêm khung mới: { id: "my_4o_02", vi: "...", en: "...", c1: "#hex", c2: "#hex" },
         ];
-        var MY_VER = 4;   // tăng số này khi đổi ảnh để app tải lại, tránh dùng bản cũ trong bộ nhớ đệm
+        var MY_VER = 6;   // tăng số này khi đổi ảnh để app tải lại, tránh dùng bản cũ trong bộ nhớ đệm
         var SEC_VI = "Photobooth & Khung ảnh (beta)", SEC_EN = "Photobooth & Frame (beta)";
 
         var cfgM = JSON.parse(obj.entries.camera_filter_config || "{}");
         cfgM.remote_filters = cfgM.remote_filters || [];
         cfgM.picker_filters = cfgM.picker_filters || [];
         cfgM.sheet_filters = cfgM.sheet_filters || [];
-        var ids = [], idsOnePhoto = [], idsFourPhotos = [], idsCmt = [], idsLifestyle = [];
+        var ids = [], idsOnePhoto = [], idsTwoPhotos = [], idsThreePhotos = [], idsFourPhotos = [], idsCmt = [], idsLifestyle = [], idsTrending = [];
         MY_FRAMES.forEach(function (m) {
             var img = MY_BASE + "/" + m.id + ".png?v=" + MY_VER;
             var ico = MY_BASE + "/" + m.id + "_icon.png?v=" + MY_VER;
             var category = m.group_vi || (m.id.indexOf("pb_khung1_") === 0 ? "Photobooth 1 \u1EA2nh \uD83D\uDCF8"
+                : m.id.indexOf("pb_khung3_") === 0 ? "Photobooth 3 \u1EA2nh \uD83D\uDDFF"
                 : m.id.indexOf("pb_khung4_") === 0 ? "Photobooth 4 \u1EA2nh \uD83D\uDCF8"
                 : m.id.indexOf("cmt_") === 0 ? "CMT"
                 : SEC_VI);
@@ -918,19 +987,63 @@ if (/locket/i.test(ua) || obj.entries || obj.state) {
             cfgM.remote_filters = cfgM.remote_filters.filter(function (f) { return f.uid !== m.id; });
             cfgM.remote_filters.push(entry);
             if (cfgM.picker_filters.indexOf(m.id) < 0) cfgM.picker_filters.push(m.id);
-            if (m.group_vi === "L\u1ED1i S\u1ED1ng") idsLifestyle.push(m.id);
+            if (m.group_vi === "Lối Sống") idsLifestyle.push(m.id);
+            else if (m.group_vi === "Trending") idsTrending.push(m.id);
             else if (m.id.indexOf("pb_khung1_") === 0) idsOnePhoto.push(m.id);
+            else if (m.id.indexOf("pb_khung2_") === 0) idsTwoPhotos.push(m.id);
+            else if (m.id.indexOf("pb_khung3_") === 0) idsThreePhotos.push(m.id);
             else if (m.id.indexOf("pb_khung4_") === 0) idsFourPhotos.push(m.id);
             else if (m.id.indexOf("cmt_") === 0) idsCmt.push(m.id);
             else ids.push(m.id);
         });
-        var groups = [];
-        if (idsOnePhoto.length) groups.push({ title: { en: "Photobooth 1 Photo", vi: "Photobooth 1 Ảnh" }, filter_ids: idsOnePhoto, filterIds: idsOnePhoto });
-        if (idsFourPhotos.length) groups.push({ title: { en: "Photobooth 4 Photos", vi: "Photobooth 4 Ảnh" }, filter_ids: idsFourPhotos, filterIds: idsFourPhotos });
-        if (idsLifestyle.length) groups.push({ title: { en: "Lifestyle", vi: "L\u1ED1i S\u1ED1ng" }, filter_ids: idsLifestyle, filterIds: idsLifestyle });
-        if (idsCmt.length) groups.push({ title: { en: "Comments", vi: "CMT" }, filter_ids: idsCmt, filterIds: idsCmt });
-        if (ids.length) groups.push({ title: { en: SEC_EN, vi: SEC_VI }, filter_ids: ids, filterIds: ids });
-        var ownGroupTitles = [SEC_VI, SEC_EN, "Photobooth 1 \u1EA2nh", "Photobooth 1 Photo", "Photobooth 4 \u1EA2nh", "Photobooth 4 Photos", "L\u1ED1i S\u1ED1ng", "Lifestyle", "CMT", "Comments"];
+        var availableFilterIds = Object.create(null);
+        cfgM.remote_filters.forEach(function (f) {
+            var filterId = f && (f.uid || f.id);
+            if (filterId) availableFilterIds[filterId] = true;
+        });
+        var groups = [], groupedFilterIds = Object.create(null);
+        var groupTemplates = [
+            {"id":"group_photobooth","title":{"en":"PhotoBooth 4 \u1ea3nh \ud83d\udcf8","vi":"PhotoBooth 4 \u1ea3nh \ud83d\udcf8"},"filter_ids":["pb_khung4_merry_christmas","pb_khung4_christmas_palette","pb_khung4_happy_birthday","pb_khung4_shin1","pb_khung4_shin2","pb_khung4_shin3","pb_khung4_smile","pb_khung4_scrapbook_do","pb_khung4_inspire_arena","pb_khung4_my_vault","pb_khung4_cham_bi","pb_khung4_cham_bi_den","pb_khung4_likeble","pb_khung4_razzle","pb_khung4_your_title","pb_khung4_soulmate_film","pb_khung4_mimi","pb_khung4_fairy_film","pb_khung4_foto_lush","pb_khung4_photoism","pb_khung4_twinkle_booth","pb_khung4_equinox","pb_khung4_i_love_you","pb_khung4_film","pb_khung4_dream_cream","pb_khung4_berry_days","pb_khung4_scrapbook","pb_khung4_so_cool","pb_khung4_happy_snap","pb_khung4_sky_diary","pb_khung4_4cut","pb_khung4_holo_4cut","pb_khung4_scrapbook_ripped_4cut","pb_khung4_ripped_paper_4cut","pb_khung4_denim_ripped_2x2","pb_khung4_dem_day_sao","pb_khung4_stardust","pb_khung4_kodak400","pb_khung4_bloom_diary","pb_khung4_besties","pb_khung4_snoopy_instagram","pb_khung4_ngay_moi","pb_khung4_ios_home","pb_khung4_locket_reactions","pb_khung4_jack97"]},
+            {"id":"group_photobooth_2","title":{"en":"Hai \u0110\u1ee9a M\u1ed9t Khung \ud83d\udc9e","vi":"Hai \u0110\u1ee9a M\u1ed9t Khung \ud83d\udc9e"},"filter_ids":["pb_khung2_Polaroid_vintage","pb_khung2_merry_christmas","pb_khung2_soulmate","pb_khung2_love_postcard","pb_khung2_camera_pic","pb_khung2_anhdep","pb_khung2_di_choi_thoi","pb_khung2_thelove","pb_khung2_outfit","pb_khung2_thu_tinh","pb_khung2_tin_nong","pb_khung2_thang_ngay_ben_nhau","pb_khung2_may_anh","pb_khung2_ki_niem","pb_khung2_khi_tinh_iu_den","pb_khung2_khi_e_vang","pb_khung2_dieu_em_uoc_ao","pb_khung2_shin_chan","pb_khung2_cafeday","pb_khung2_dual_camera","pb_khung2_anhco","pb_khung2_len_do"]},
+            {"id":"group_photobooth_3","title":{"en":"B\u1ed9 Ba B\u00e1 \u0110\u1ea1o \ud83e\udd1f","vi":"B\u1ed9 Ba B\u00e1 \u0110\u1ea1o \ud83e\udd1f"},"filter_ids":["pb_khung3_christmas1","pb_khung3_christmas2","pb_khung3_christmas3","pb_khung3_we_are_friend","pb_khung3_taste_of_love","pb_khung3_google","pb_khung3_photo_iphone","pb_khung3_polaroid2","pb_khung3_da_bao","pb_khung3_mothaiba","pb_khung3_ngay_mai_tuoi_sang","pb_khung3_memory","pb_khung3_Vinyl","pb_khung3_Polaroid","pb_khung3_photodump","pb_khung3_pixel1","pb_khung3_music","pb_khung3_daily_us","pb_khung3_hen_nha","pb_khung3_hoi_ban_than","pb_khung3_love_so_much"]},
+            {"id":"group_trend_comment_tiktok","title":{"en":"C\u01b0 D\u00e2n M\u1ea1ng N\u00f3i G\u00ec \ud83d\udcac","vi":"C\u01b0 D\u00e2n M\u1ea1ng N\u00f3i G\u00ec \ud83d\udcac"},"filter_ids":["cmt_siuu","cmt_phai_luon_tu_te","cmt_chi_can_mot_vet_xuoc","cmt_sontung","cmt_locket","cmt_binh_luan_minh_tue","cmt_xinh","cmt_posst","cmt_flash","cmt_duanma","cmt_dichup","cmt_chuano","cmt_anhdim","cmt_lien_quan_love_lop"]},
+            {"id":"group_camera_filters","title":{"en":"Camera Filter \ud83c\udf9e\ufe0f","vi":"Camera Filter \ud83c\udf9e\ufe0f"},"filter_ids":["photo_effect_co_dien","photo_effect_dem_xanh","photo_effect_film","photo_effect_matte","photo_effect_nhat","photo_effect_pastel","photo_effect_teal_va_cam","photo_effect_trang_den","photo_effect_tuong_phan","photo_effect_am_ap","photo_effect_mat_lanh","photo_effect_am_mat_ong","photo_effect_blue_hour","photo_effect_film_nau","photo_effect_hong_milk","photo_effect_lo_sang_film","photo_effect_matcha","photo_effect_tim_y2k","photo_effect_xanh_film"]},
+            {"id":"group_single_frame","title":{"en":"Khung Vi\u1ec1n Hot Trend \ud83d\uddbc\ufe0f","vi":"Khung Vi\u1ec1n Hot Trend \ud83d\uddbc\ufe0f"},"filter_ids":["pb_khung1_locket_camera","pb_khung1_spotifyPC","pb_khung1_spotify_hong","pb_khung1_camfuji","pb_khung1_menu_ios","pb_khung1_iphone","pb_khung1_tivi","pb_khung1_the_gioi_cua_2_ta","pb_khung1_Camera_iPhone","pb_khung1_khong_buong","pb_khung1_selflove","pb_khung1_thu_tinh","pb_khung1_ptb","pb_khung1_oi_tinh_yeu","pb_khung1_card","pb_khung1_love_e_nhiu","pb_khung1_ki_niem_tuoi_dep","pb_khung1_ins","pb_khung1_hoi_chieu_troi_mua","pb_khung1_dia","pb_khung1_chuong_cuoi","pb_khung1_maytinh","pb_khung1_mat_tin_hieu","pb_khung1_ronaldo_cr7","pb_khung1_snoopy_may_anh"]},
+            {"id":"group_trend","title":{"en":"Trend Hot \ud83d\udd25","vi":"Trend Hot \ud83d\udd25"},"filter_ids":["trend_gay_meter","weekday_depth","pb_khung1_chua_som","trend_bang_tin_khan","trend_ve_giu_xe","trend_vo_hoc_sinh","trend_giao_vien_cham_bai","trend_nhiem_vu_hom_nay_la","trend_hoa_don_di_choi","trend_binh_luan_duoc_ghim","trend_camera_an_ninh","trend_thong_bao_ngan_hang","trend_chat_nhom_leak"]},
+            {"id":"group_mood_quotes","title":{"en":"T\u00e2m Tr\u1ea1ng & C\u00e0 Kh\u1ecba \ud83d\udcac","vi":"T\u00e2m Tr\u1ea1ng & C\u00e0 Kh\u1ecba \ud83d\udcac"},"filter_ids":["pb_khung1_khong_can_ai_duyet","pb_khung1_ban_la_gi_ma_toi_phai_ban_tam","pb_khung1_ong_troi_that_bat_cong","pb_khung1_yeu_giau_chu_co_phai_yeu_dau_dau_ma_doi_ghen","pb_khung1_me_con_dien","pb_khung1_thieu_vang_ngot_ngao_cua_em","pb_khung1_loi_cua_tao_a","pb_khung1_tao_song_sao","pb_khung1_tuyet_vong","pb_khung1_dech_quan_tam","pb_khung1_met5_ma_cai_toi5m1","pb_khung1_99_phan_tram_co_the_la_ngai","pb_khung1_noi_ko_buon_la_noi_doi","pb_khung1_mo_long_lan_nao_la_du_ma_lan_do","pb_khung1_uoc_gi_buon_cung_ra_tien","pb_khung1_han_toan","pb_khung1_khong_tin_dan_ong","pb_khung1_kho_do_danh","pb_khung1_xinh_gai_tinh_quai","pb_khung1_song_basic","pb_khung1_hoang_tu_am_o","pb_khung1_siri_tua_den_doan_giau","pb_khung1_siri_khoi_phuc_so_du","pb_khung1_nhin_lai_quang_thoi_gian","pb_khung1_ngoc_nghech"]},
+            {"id":"group_goofy","title":{"en":"R\u1ea1p Xi\u1ebfc Trung \u01af\u01a1ng \ud83e\udd2a","vi":"R\u1ea1p Xi\u1ebfc Trung \u01af\u01a1ng \ud83e\udd2a"},"filter_ids":["pb_khung1_meme_meo","pb_khung1_faker","pb_khung3_fruit","pb_khung1_mona_lisa","pb_khung2_monkey","pb_khung1_messi","pb_khung1_ronaldo_cup","pb_khung2_cuoi_vespa","pb_khung1_anh_tho","pb_khung1_the_hinh","pb_khung1_matmoc"]},
+            {"id":"group_frames","title":{"en":"Khung Xinh H\u1ebft C\u1ee9u \ud83c\udf80","vi":"Khung Xinh H\u1ebft C\u1ee9u \ud83c\udf80"},"filter_ids":["pb_khung1_color","pb_khung1_meow","pb_khung1_sao_nen_trang","pb_khung1_nen_mua","pb_khung1_cute","pb_khung1_luffy","pb_khung1_frame_classic_pb","pb_khung1_hello_kitty_pastel_ngot_ngao","pb_khung1_hello_kitty_hong_pastel","pb_khung1_pastel_vien_ren","pb_khung1_hoa_pastel_vien_xanh_xinh","pb_khung1_spiderred","pb_khung1_khong_gian_xanh_pastel","pb_khung1_ngoi_sao_hong_pastel","pb_khung1_pastel_so_hai_cau","pb_khung1_shin_chan","pb_khung1_anh_hellokitty_v_sao","pb_khung1_xanh_tay_sao_vang","pb_khung1_sinh_nhat_hello_kitty","pb_khung1_y2k_silver_holo","pb_khung1_denim_ripped","pb_khung1_film_nostalgia","pb_khung1_photobooth_cute","pb_khung1_sao_kinh_mo"]},
+            {"id":"group_hot_ai_3d","title":{"en":"AI 3D Hot \ud83d\udd25","vi":"AI 3D Hot \ud83d\udd25"},"filter_ids":["ai_tai_tho","ai_mu_ngu_khoc","ai_jollibee","ai_nak_ve_than","ai_gojo_satoru","ai_shopee_food","ai_fireworks","ai_harry_potter","ai_minecraft","ai_fire_flame","ai_giant_spider","ai_ocean_underwater","ai_ufo_alien","ai_sweet_hearts","ai_volcano_lava","ai_rain_storm","ai_fortnite_llama","ai_watercolor_art","ai_golden_hour"]},
+            {"id":"group_mischief","title":{"en":"H\u00e0i h\u01b0\u1edbc","vi":"H\u00e0i h\u01b0\u1edbc"},"filter_ids":["okay_wig","influencer","looks_maxxing","toothless","bye_brows","ai_spooky_ghost","ai_cute_zombie"]},
+            {"id":"group_appearance","title":{"en":"Ngo\u1ea1i h\u00ecnh","vi":"Ngo\u1ea1i h\u00ecnh"},"filter_ids":["bowling_ball","blonde_bleached","beard","bob_cut","buns","tatted","mohawk","braces","bye_brows","ai_rose_flower","ai_jungle_leaf"]},
+            {"id":"group_event","title":{"en":"S\u1ef1 ki\u1ec7n","vi":"S\u1ef1 ki\u1ec7n"},"filter_ids":["pb_khung1_locket","slimed","princess","disco_lights","cash_money","happy_birthday"]},
+            {"id":"group_cute","title":{"en":"D\u1ec5 th\u01b0\u01a1ng","vi":"D\u1ec5 th\u01b0\u01a1ng"},"filter_ids":["cutesy","sticker_face","flower_crown","love_bug"]},
+            {"id":"group_costume","title":{"en":"Trang ph\u1ee5c","vi":"Trang ph\u1ee5c"},"filter_ids":["wedding","cowboy_cowgirl","giraffe","clown","ai_shrek_ogre","ai_superhero_cape","ai_pirate_hat"]},
+            {"id":"group_holiday","title":{"en":"Ng\u00e0y l\u1ec5","vi":"Ng\u00e0y l\u1ec5"},"filter_ids":["easter_bunney_cutout","easter_chick_cutout","bearded","leprechaun","lucky_face","ai_sweet_hearts","elf_cutout","santa_cutout","frosty"]}
+        ];
+        groupTemplates.forEach(function (group) {
+            var validIds = group.filter_ids.filter(function (id) { return !!availableFilterIds[id]; });
+            if (!validIds.length) return;
+            validIds.forEach(function (id) { groupedFilterIds[id] = true; });
+            groups.push({ id: group.id, title: group.title, filter_ids: validIds, filterIds: validIds });
+        });
+        function addRemainingGroup(id, title, filterIds) {
+            var remaining = filterIds.filter(function (filterId) {
+                return availableFilterIds[filterId] && !groupedFilterIds[filterId];
+            });
+            if (!remaining.length) return;
+            remaining.forEach(function (filterId) { groupedFilterIds[filterId] = true; });
+            groups.push({ id: id, title: title, filter_ids: remaining, filterIds: remaining });
+        }
+        addRemainingGroup("group_photobooth_1_other", { en: "Photobooth 1 Photo", vi: "Photobooth 1 Photo" }, idsOnePhoto);
+        addRemainingGroup("group_photobooth_2_other", { en: "Two Photo Frames", vi: "Two Photo Frames" }, idsTwoPhotos);
+        addRemainingGroup("group_photobooth_3_other", { en: "Photobooth 3 Photos", vi: "Photobooth 3 Photos" }, idsThreePhotos);
+        addRemainingGroup("group_photobooth_4_other", { en: "Photobooth 4 Photos", vi: "Photobooth 4 Photos" }, idsFourPhotos);
+        addRemainingGroup("group_lifestyle_other", { en: "Lifestyle", vi: "Lifestyle" }, idsLifestyle);
+        addRemainingGroup("group_trending_other", { en: "Trending", vi: "Trending" }, idsTrending);
+        addRemainingGroup("group_cmt_other", { en: "Comments", vi: "Comments" }, idsCmt);
+        addRemainingGroup("group_other_filters", { en: "Other Filters", vi: "Other Filters" }, ids);
+        var ownGroupTitles = [SEC_VI, SEC_EN, "Photobooth 1 Photo", "Photobooth 4 Photos", "Photobooth 3 Photos", "Lifestyle", "CMT", "Comments", "Trending"].concat(groupTemplates.map(function (group) { return group.title.en; }));
         cfgM.sheet_filters = groups.concat(cfgM.sheet_filters.filter(function (g) {
             var title = g && g.title;
             var vi = typeof title === "string" ? title : title && title.vi;
