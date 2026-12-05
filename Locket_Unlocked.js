@@ -842,7 +842,8 @@ if (/locket/i.test(ua) || obj.entries || obj.state) {
     //   MY_BASE/<id>.png        (khung 1080x1080, ô trong suốt)
     //   MY_BASE/<id>_icon.png   (icon 256x256)
     try {
-        var MY_BASE = "https://two1710.github.io/photobooth";
+        var MY_BASE = "https://raw.githubusercontent.com/camt39/LocketGold/main/images";
+        var LEGACY_MY_BASE = "https://two1710.github.io/photobooth";
         var MY_FRAMES = [
             { id: "my_4o_01", vi: "Khung 4 Ô Hồng", en: "Pink 4-Cell", c1: "#FF6FA5", c2: "#FFD1E3" },
             { id: "my_hk_02", vi: "Hello Kitty 4 Ô", en: "Hello Kitty 4-Cell", c1: "#FF70A6", c2: "#FFD6E8" },
@@ -966,8 +967,9 @@ if (/locket/i.test(ua) || obj.entries || obj.state) {
         cfgM.sheet_filters = cfgM.sheet_filters || [];
         var ids = [], idsOnePhoto = [], idsTwoPhotos = [], idsThreePhotos = [], idsFourPhotos = [], idsCmt = [], idsLifestyle = [], idsTrending = [];
         MY_FRAMES.forEach(function (m) {
-            var img = MY_BASE + "/" + m.id + ".png?v=" + MY_VER;
-            var ico = MY_BASE + "/" + m.id + "_icon.png?v=" + MY_VER;
+            var assetBase = m.id.indexOf("my_") === 0 ? LEGACY_MY_BASE : MY_BASE;
+            var img = assetBase + "/" + m.id + ".png?v=" + MY_VER;
+            var ico = m.id.indexOf("my_") === 0 ? assetBase + "/" + m.id + "_icon.png?v=" + MY_VER : img;
             var category = m.group_vi || (m.id.indexOf("pb_khung1_") === 0 ? "Photobooth 1 \u1EA2nh \uD83D\uDCF8"
                 : m.id.indexOf("pb_khung3_") === 0 ? "Photobooth 3 \u1EA2nh \uD83D\uDDFF"
                 : m.id.indexOf("pb_khung4_") === 0 ? "Photobooth 4 \u1EA2nh \uD83D\uDCF8"
