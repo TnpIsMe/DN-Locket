@@ -46,8 +46,8 @@ if (/locket/i.test(ua) || obj.entries || obj.state) {
             tag_gradient: true,
             tag_style: "gold_gradient",
             title: "Thông Báo !",
-            image_url: "https://raw.githubusercontent.com/Two1710/DN-Locket/refs/heads/main/img/banner.jpg",
-            image_link: "https://raw.githubusercontent.com/Two1710/DN-Locket/refs/heads/main/img/banner.jpg",
+            image_url: "https://raw.githubusercontent.com/Two1710/DN-Locket/refs/heads/main/img/banner.png",
+            image_link: "https://raw.githubusercontent.com/Two1710/DN-Locket/refs/heads/main/img/banner.png",
             feature_set: [{
                 title: "Cao Dương Nghĩa (Two1710) 💛",
                 body: "Đã kích hoạt thành công Locket Gold VIP 💛"
@@ -955,35 +955,10 @@ if (/locket/i.test(ua) || obj.entries || obj.state) {
             { id: "pb_khung4_shin3", vi: "Shin 3", en: "Shin 3", c1: "#E75A4F", c2: "#F6C36A" },
             { id: "pb_khung4_sky_diary", vi: "Nhật Ký Bầu Trời", en: "Sky Diary", c1: "#70B7E5", c2: "#D6EEFF" },
             { id: "pb_khung4_smile", vi: "Nụ Cười", en: "Smile", c1: "#F5C84C", c2: "#FFD6A5" },
-            { id: "pb_khung4_so_cool", vi: "So Cool", en: "So Cool", c1: "#3E83B8", c2: "#A9D9F0" },
-            { id: "pb_khung1_hoi_chieu_troi_mua", vi: "Hồi Chiếu Trời Mưa", en: "Rainy Day Memories", c1: "#65798C", c2: "#D7E5EC" },
-            { id: "pb_khung1_ins", vi: "Instagram", en: "Instagram", c1: "#C13584", c2: "#FCAF45" },
-            { id: "pb_khung1_ki_niem_tuoi_dep", vi: "Kỉ Niệm Tươi Đẹp", en: "Sweet Memories", c1: "#E6A1B4", c2: "#F9E4D8" },
-            { id: "pb_khung1_menu_ios", vi: "Menu iOS", en: "iOS Menu", c1: "#5A7DBD", c2: "#D9E8F7" },
-            { id: "pb_khung1_ngoi_sao_hong_pastel", vi: "Ngôi Sao Hồng Pastel", en: "Pastel Pink Star", c1: "#EE9DBD", c2: "#FCE5F0" },
-            { id: "pb_khung1_snoopy_may_anh", vi: "Snoopy Máy Ảnh", en: "Snoopy Camera", c1: "#78A9CC", c2: "#E5F0F7" },
-            { id: "pb_khung4_4cut", vi: "4 Cut", en: "4 Cut", c1: "#333333", c2: "#F1E9DD" },
-            { id: "pb_khung4_berry_days", vi: "Berry Days", en: "Berry Days", c1: "#D96680", c2: "#F8DCE3" },
-            { id: "pb_khung4_bo_xanh", vi: "Bồ Xanh", en: "Blue Bear", c1: "#6598B8", c2: "#DCECF4" },
-            { id: "pb_khung4_bt21_do", vi: "BT21 Đỏ", en: "BT21 Red", c1: "#D94B54", c2: "#F5D7D4" },
-            { id: "pb_khung4_bt21_party", vi: "BT21 Party", en: "BT21 Party", c1: "#A56BBC", c2: "#F6D7E9" },
-            { id: "pb_khung4_bt21_tim", vi: "BT21 Tím", en: "BT21 Purple", c1: "#7956A8", c2: "#E5D9F3" },
-            { id: "pb_khung4_bts", vi: "BTS", en: "BTS", c1: "#74599A", c2: "#E7DFF0" },
-            { id: "pb_khung4_capybara_ca_phe", vi: "Capybara Cà Phê", en: "Capybara Coffee", c1: "#9A7055", c2: "#F0DFC9" },
-            { id: "pb_khung4_capybara_tra_sua", vi: "Capybara Trà Sữa", en: "Capybara Milk Tea", c1: "#B78365", c2: "#F4E2D4" },
-            { id: "pb_khung4_cho_vang_cau_vong", vi: "Chó Vàng Cầu Vồng", en: "Golden Dog Rainbow", c1: "#E8B94D", c2: "#F8E6B5" },
-            { id: "pb_khung4_cinnamoroll_thien_than", vi: "Cinnamoroll Thiên Thần", en: "Angel Cinnamoroll", c1: "#82BDEB", c2: "#E5F4FF" },
-            { id: "pb_khung4_conan", vi: "Conan", en: "Conan", c1: "#3477B8", c2: "#D7E9F8" },
-            { id: "pb_khung4_conan_trinh_tham", vi: "Conan Trinh Thám", en: "Detective Conan", c1: "#344A67", c2: "#DCE4EC" },
-            { id: "pb_khung4_doraemon", vi: "Doraemon", en: "Doraemon", c1: "#328DC4", c2: "#D9F0FC" },
-            { id: "pb_khung4_dragon_ball", vi: "Dragon Ball", en: "Dragon Ball", c1: "#E98232", c2: "#F8DFB6" },
-            { id: "pb_khung4_mimi", vi: "Mimi", en: "Mimi", c1: "#D876A5", c2: "#F8E0EC" },
-            { id: "pb_khung4_razzle", vi: "Razzle", en: "Razzle", c1: "#9A65B8", c2: "#E8D8F3" },
-            { id: "pb_khung4_scrapbook", vi: "Scrapbook", en: "Scrapbook", c1: "#B77B57", c2: "#F0E2D2" },
-            { id: "pb_khung4_shin_cau_vong", vi: "Shin Cầu Vồng", en: "Rainbow Shin", c1: "#4C9C78", c2: "#F3CF7A" }
+            { id: "pb_khung4_so_cool", vi: "So Cool", en: "So Cool", c1: "#3E83B8", c2: "#A9D9F0" }
             // thêm khung mới: { id: "my_4o_02", vi: "...", en: "...", c1: "#hex", c2: "#hex" },
         ];
-        var MY_VER = 7;   // tăng số này khi đổi ảnh để app tải lại, tránh dùng bản cũ trong bộ nhớ đệm
+        var MY_VER = 6;   // tăng số này khi đổi ảnh để app tải lại, tránh dùng bản cũ trong bộ nhớ đệm
         var SEC_VI = "Photobooth & Khung ảnh (beta)", SEC_EN = "Photobooth & Frame (beta)";
 
         var cfgM = JSON.parse(obj.entries.camera_filter_config || "{}");
@@ -994,7 +969,7 @@ if (/locket/i.test(ua) || obj.entries || obj.state) {
         MY_FRAMES.forEach(function (m) {
             var assetBase = m.id.indexOf("my_") === 0 ? LEGACY_MY_BASE : MY_BASE;
             var img = assetBase + "/" + m.id + ".png?v=" + MY_VER;
-            var ico = assetBase + "/" + m.id + "_icon.png?v=" + MY_VER;
+            var ico = m.id.indexOf("my_") === 0 ? assetBase + "/" + m.id + "_icon.png?v=" + MY_VER : img;
             var category = m.group_vi || (m.id.indexOf("pb_khung1_") === 0 ? "Photobooth 1 \u1EA2nh \uD83D\uDCF8"
                 : m.id.indexOf("pb_khung3_") === 0 ? "Photobooth 3 \u1EA2nh \uD83D\uDDFF"
                 : m.id.indexOf("pb_khung4_") === 0 ? "Photobooth 4 \u1EA2nh \uD83D\uDCF8"
