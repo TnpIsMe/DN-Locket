@@ -45,21 +45,32 @@ if (typeof $response === "undefined") {
   // ---- request ----
   var body = {};
   try { body = JSON.parse($request.body || "{}"); } catch (e) { body = {}; }
-  var d = body.data || {};
-  var id = String(d.filter_id || "");
+  var d = body.data && typeof body.data === "object" ? body.data : body;
+  var id = String(d.filter_id || d.filterId || body.filter_id || body.filterId || "");
+  var rawImages = d.image_urls || d.images || d.image_url || d.imageUrl || body.image_urls || body.image_url || body.imageUrl || [];
+  if (!Array.isArray(rawImages)) rawImages = [rawImages];
+  var incoming = rawImages.map(function (item) {
+    return typeof item === "string" ? item : item && (item.image_url || item.imageUrl || item.url);
+  }).filter(function (url) { return typeof url === "string" && url.length > 0; });
   var val = "";
-  if (/^(?:my_|cmt_|pb_khung[134]_|trend_)[A-Za-z0-9_]+$/.test(id) && d.image_url) {
-    var list = [d.image_url];
+  if (/^(?:my_|cmt_|pb_khung[134]_|trend_)[A-Za-z0-9_]+$/.test(id) && incoming.length) {
+    var list = incoming;
     var n = MULTI[id] || 0;
     if (n > 1) {
       var prev = null;
       try { prev = JSON.parse($persistentStore.read("pb_multi_" + id) || "null"); } catch (e) { prev = null; }
-      list = (prev && prev.u && prev.u.length < n && Date.now() - prev.t < RESET_MS) ? prev.u.concat([d.image_url]) : [d.image_url];
+      list = (prev && Array.isArray(prev.u) && prev.u.length < n && Date.now() - prev.t < RESET_MS)
+        ? prev.u.concat(incoming).slice(0, n)
+        : incoming.slice(0, n);
       try { $persistentStore.write(JSON.stringify({ t: Date.now(), u: list }), "pb_multi_" + id); } catch (e) {}
     }
     val = JSON.stringify({ t: Date.now(), u: list, f: id });
   }
-  try { $persistentStore.write(val, KEY); } catch (e) {}
+  // Do not erase the last recognized frame when another request on the same
+  // endpoint has a different payload shape (for example a companion metadata call).
+  if (val) {
+    try { $persistentStore.write(val, KEY); } catch (e) {}
+  }
   $done({});
 } else {
   // ---- response ----
