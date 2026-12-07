@@ -40,6 +40,11 @@ function b64url(raw) {
   return out;
 }
 function hex(n) { var s = ""; while (s.length < n) s += Math.floor(Math.random() * 16).toString(16); return s; }
+function requiredPhotos(id) {
+  // Keep request and response thresholds identical. A 4-cell frame not in
+  // MULTI must still wait for four captures on both sides of the hook.
+  return MULTI[id] || (/^pb_khung4_/.test(id) ? 4 : 1);
+}
 
 if (typeof $response === "undefined") {
   // ---- request ----
@@ -50,7 +55,10 @@ if (typeof $response === "undefined") {
   var val = "";
   if (/^(?:my_|cmt_|pb_khung[134]_|trend_)[A-Za-z0-9_]+$/.test(id) && d.image_url) {
     var list = [d.image_url];
-    var n = MULTI[id] || 0;
+    // Every 4-cell photobooth frame needs four separate capture requests.
+    // Keep the explicit table for special 3/4-photo layouts, but don't let a
+    // newly added pb_khung4_* frame silently fall back to a single photo.
+    var n = requiredPhotos(id);
     if (n > 1) {
       var prev = null;
       try { prev = JSON.parse($persistentStore.read("pb_multi_" + id) || "null"); } catch (e) { prev = null; }
@@ -69,7 +77,7 @@ if (typeof $response === "undefined") {
   try { p = saved ? JSON.parse(saved) : null; } catch (e) { p = null; }
   if (!p || Date.now() - p.t > 120000) {
     $done({});
-  } else if (!Array.isArray(p.u) || p.u.length < (MULTI[p.f] || 1)) {
+  } else if (!Array.isArray(p.u) || p.u.length < requiredPhotos(p.f)) {
     // Keep the app's intermediate response until every photo for this frame arrives.
     $done({});
   } else {
