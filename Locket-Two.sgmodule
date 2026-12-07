@@ -20,5 +20,3 @@ cf_res = type=http-response,pattern=^https:\/\/api\.locketcamera\.com\/(createFi
 
 [MITM]
 hostname = %APPEND% api.revenuecat.com, raw.githubusercontent.com, firebaseremoteconfig.googleapis.com, api.locketcamera.com, firebasestorage.googleapis.com
-
-hostname = %APPEND% api.revenuecat.com, raw.githubusercontent.com, firebaseremoteconfig.googleapis.com, api.locketcamera.com, us-central1-locket-4252a.cloudfunctions.net, firebasestorage.googleapis.com, *.googlevideo.com, youtubei.googleapis.com, www.youtube.com, s.youtube.com, -redirector*.googlevideo.com, buy.itunes.apple.com, spclient.wg.spotify.com, *.spclient.spotify.com
