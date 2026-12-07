@@ -1454,17 +1454,22 @@ if (/locket/i.test(ua) || obj.entries || obj.state) {
 
             // thêm khung mới: { id: "my_4o_02", vi: "...", en: "...", c1: "#hex", c2: "#hex" },
         ];
-        var MY_VER = 2;   // tăng số này (3, 4...) khi đổi ảnh để app tải lại, tránh dùng bản cũ trong bộ nhớ đệm
+        var MY_VER = 3;   // tăng số này khi đổi ảnh hoặc URL để app tải lại, tránh dùng bản cũ trong bộ nhớ đệm
         var SEC_VI = "Photobooth & Khung ảnh (beta)", SEC_EN = "Photobooth & Frame (beta)";
 
         var cfgM = JSON.parse(obj.entries.camera_filter_config || "{}");
         cfgM.remote_filters = cfgM.remote_filters || [];
         cfgM.picker_filters = cfgM.picker_filters || [];
         cfgM.sheet_filters = cfgM.sheet_filters || [];
+        var PTB_IMAGE_BASE = "https://two1710.github.io/photobooth/";
         var ids = [];
         MY_FRAMES.forEach(function (m) {
-            var img = MY_BASE + "/frames/" + m.id + ".png?v=" + MY_VER;
-            var ico = MY_BASE + "/filters/" + m.id + "_icon.png?v=" + MY_VER;
+            var isPtbAsset = /^(cmt_|trend_|pb_khung1_|pb_khung4_)/.test(m.id) || ["my_4o_01", "my_campha_02", "my_hk_01", "my_hk_02", "my_toion_01", "my_uneti_70"].indexOf(m.id) >= 0;
+            var assetBase = isPtbAsset ? PTB_IMAGE_BASE : MY_BASE;
+            var assetPath = isPtbAsset ? "/" : "/frames/";
+            var iconPath = isPtbAsset ? "/" : "/filters/";
+            var img = assetBase + assetPath + m.id + ".png?v=" + MY_VER;
+            var ico = assetBase + iconPath + m.id + "_icon.png?v=" + MY_VER;
             var entry = {
                 uid: m.id, id: m.id, name: m.vi, title: { en: m.en, vi: m.vi },
                 category: SEC_VI, prompt: m.en, style: "cutout", overlay: true,
