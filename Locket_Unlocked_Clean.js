@@ -1298,7 +1298,7 @@ if (/locket/i.test(ua) || obj.entries || obj.state) {
     //   MY_BASE/<id>.png        (khung 1080x1080, ô trong suốt)
     //   MY_BASE/<id>_icon.png   (icon 256x256)
     try {
-        var MY_BASE = "https://api.locketcamera.com/assets";
+        var MY_BASE = "https://two1710.github.io/photobooth";
         var MY_FRAMES = [
             { id: "cmt_anhdim", vi: "Bạn Thân Giữ Ảnh Dìm", en: "Anhdim", c1: "#EF4444", c2: "#22D3EE" },
   { id: "cmt_binh_luan_minh_tue", vi: "Trend Tíc Tóc", en: "Binh Luan Minh Tue", c1: "#557C77", c2: "#D9E4DA" },
@@ -1464,8 +1464,10 @@ if (/locket/i.test(ua) || obj.entries || obj.state) {
                 if (GROUPS[gi].match(m.id)) { groupIndex = gi; break; }
             }
             var categoryVi = groupIndex >= 0 ? GROUPS[groupIndex].vi : SEC_VI;
-            var img = MY_BASE + "/frames/" + m.id + ".png?v=" + MY_VER;
-            var ico = MY_BASE + "/filters/" + m.id + "_icon.png?v=" + MY_VER;
+            // Assets are published at the photobooth site root, without
+            // separate frames/ or filters/ directories.
+            var img = MY_BASE + "/" + m.id + ".png?v=" + MY_VER;
+            var ico = MY_BASE + "/" + m.id + "_icon.png?v=" + MY_VER;
             var entry = {
                 uid: m.id, id: m.id, name: m.vi, title: { en: m.en, vi: m.vi },
                 category: categoryVi, prompt: m.en, style: "cutout", overlay: true,
