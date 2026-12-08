@@ -6,32 +6,28 @@ function decodePayload(value) {
   return JSON.parse(Buffer.from(padded, "base64").toString("utf8"));
 }
 
-export default async function handler(req) {
+export default async function handler(req, res) {
   if (req.method !== "POST" && req.method !== "GET") {
-    return new Response(JSON.stringify({ error: "POST or GET required" }), {
-      status: 405,
-      headers: { "Content-Type": "application/json" }
-    });
+    res.status(405).json({ error: "POST or GET required" });
+    return;
   }
 
   try {
     let body = {};
 
     if (req.method === "POST") {
-      body = await req.json();
+      body = req.body || {};
+      if (typeof body === "string") body = JSON.parse(body);
     } else {
-      const url = new URL(req.url);
-      body = decodePayload(url.searchParams.get("k") || "");
+      body = decodePayload(req.query.k || "");
     }
 
     const images = Array.isArray(body.images) ? body.images : (Array.isArray(body.u) ? body.u : []);
     const frameId = String(body.frame || body.f || "");
 
     if (!images.length) {
-      return new Response(JSON.stringify({ error: "Missing images" }), {
-        status: 400,
-        headers: { "Content-Type": "application/json" }
-      });
+      res.status(400).json({ error: "Missing images" });
+      return;
     }
 
     const slots = /khung4_|my_4o_01|my_campha_02|my_hk_02/.test(frameId) ? 4
@@ -45,7 +41,7 @@ export default async function handler(req) {
     }
 
     const width = 1080;
-    const height = slots === 3 ? 720 : slots === 4 ? 1080 : 1080;
+    const height = slots === 3 ? 720 : 1080;
     const composites = [];
 
     for (let i = 0; i < downloaded.length; i++) {
@@ -55,7 +51,7 @@ export default async function handler(req) {
       let cellHeight = height;
 
       if (slots === 3) {
-        cellWidth = Math.floor(width / slots);
+        cellWidth = Math.floor(width / 3);
         left = i * cellWidth;
       } else if (slots === 4) {
         cellWidth = Math.floor(width / 2);
@@ -79,17 +75,10 @@ export default async function handler(req) {
 
     const output = await canvas.composite(composites).jpeg({ quality: 92 }).toBuffer();
 
-    return new Response(output, {
-      status: 200,
-      headers: {
-        "Content-Type": "image/jpeg",
-        "Cache-Control": "public, max-age=60"
-      }
-    });
+    res.setHeader("Content-Type", "image/jpeg");
+    res.setHeader("Cache-Control", "public, max-age=60");
+    res.status(200).send(output);
   } catch (error) {
-    return new Response(JSON.stringify({ error: String(error.message || error) }), {
-      status: 500,
-      headers: { "Content-Type": "application/json" }
-    });
+    res.status(500).json({ error: String(error.message || error) });
   }
 }

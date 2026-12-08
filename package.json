@@ -2,14 +2,7 @@
   "name": "locket-photobooth-render",
   "private": true,
   "type": "module",
-  "scripts": {
-    "dev": "vercel dev",
-    "test": "node --test"
-  },
   "dependencies": {
     "sharp": "^0.34.5"
-  },
-  "devDependencies": {
-    "vercel": "^50.1.3"
   }
 }
